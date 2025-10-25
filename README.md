@@ -1,6 +1,4 @@
 <h1>Hey! Nice to see you.</h1>
-
-
 <p>Welcome to my page! </br> </br> <h3>I'm Manikandan Sukumaran, Fullstack developer from <img src="https://cdn-icons-png.flaticon.com/128/16396/16396873.png" width="13"/> Chennai, India</h3></p>
 <h4>My skills</h4>
 <p>
